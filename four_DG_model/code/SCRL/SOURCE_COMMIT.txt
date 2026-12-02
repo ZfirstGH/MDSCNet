@@ -1,0 +1,16 @@
+Repository: https://github.com/ifuturekk/SCRL
+Branch: main
+Audited commit: 0e22aad87932d60087dc96e68c0d1f919a000a82
+Source files: CIRNet.py, CIR_trainer.py, CIR_data_entropy.py, models/modules.py, models/CIR_losses.py, dataloader/CIR_dataloader.py
+
+Checked on: 2026-10-08 (Asia/Shanghai)
+Pinned sources: ../_verify/author_sources/SCRL
+Unpublished components: models/layers.py, dataloader/CIR_data_utils.py, raw_dataloader, entropy_dataloader, trainer
+User-confirmed paper parameters: sigma=2, triplet margin=0.001
+
+User-authorized reconstruction: paper and author's earlier related public code
+Related repository: https://github.com/ifuturekk/AIRNet
+Related commit: 0e7dfc2a6858b045f8ef3bd8eb49062fc0f2e6bb (2025-02-03)
+Related files: models/layers.py::ResidualBlock1D; trainer.py::trainer/evaluator
+Local replacements: layers.py, CIR_data_utils.py, indicator.py
+Details: 重建依据与验证.md

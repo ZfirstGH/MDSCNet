@@ -1,0 +1,7 @@
+Repository: https://github.com/jshzh163com/DIS
+Branch: main
+Audited commit: f5bf59f63f762aec5528c4648fc2ec2f689f3c48
+Source files: train.py, alg/algs/DIS.py, alg/opt.py, datautil/mydataloader.py
+
+Checked on: 2026-10-08 (Asia/Shanghai)
+Pinned sources: ../_verify/author_sources/DIS

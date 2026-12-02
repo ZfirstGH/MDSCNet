@@ -1,0 +1,19 @@
+model: Lifeisgood
+data:
+  input_length: 1024
+  stride: 1124
+  source_domains: 2
+  target_domains: 2
+  cwru: {samples_per_class_domain: 100, source_train_fraction: 0.6}
+  hust: {samples_per_class_domain: 150, source_train_fraction: 0.7}
+training:
+  batch_size_per_source: 32
+  epochs: 100
+  validation_frequency_epochs: 1
+  optimizer: Adam
+  learning_rate: 0.001
+  weight_decay: 0.0
+  scheduler: none
+  checkpoint_selection: max_source_validation_accuracy_then_min_loss_within_1e-6
+  evaluation: source_validation_every_epoch_then_target_once_after_best_reload
+model_params: {feature_dim: 84, keeping: 1.0, descending: false, swapping_loss_weight: 1.0}

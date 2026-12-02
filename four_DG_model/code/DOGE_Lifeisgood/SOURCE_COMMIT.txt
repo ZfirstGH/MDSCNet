@@ -1,0 +1,7 @@
+Repository: https://github.com/mozhenling/doge-lifeisgood
+Branch: master
+Audited commit: da0e7c657412a09a90cd5036c8c62e218feb0668
+Source files: algorithms/classes/Lifeisgood.py, algorithms/trainer.py, algorithms/optimization.py, networks/diag_nets.py
+
+Checked on: 2026-10-08 (Asia/Shanghai)
+Pinned sources: ../_verify/author_sources/DOGE_Lifeisgood

@@ -1,0 +1,27 @@
+model: SCRL
+data:
+  input_length: 1024
+  stride: 1124
+  source_domains: 2
+  target_domains: 2
+  pooled_sources: true
+  cwru: {samples_per_class_domain: 100, source_train_fraction: 0.6}
+  hust: {samples_per_class_domain: 150, source_train_fraction: 0.7}
+training:
+  batch_size_total: 128
+  num_workers: 4
+  persistent_workers: true
+  evaluation_device: train
+  cpu_threads: 4
+  indicator_epochs: 20
+  main_epochs: 100
+  repeats: 1
+  validation_frequency_epochs: 1
+  optimizer: Adam
+  learning_rate: 0.01
+  weight_decay: 0.0
+  scheduler: {type: StepLR, step_size_epochs: 100, gamma: 0.5}
+  checkpoint_selection: max_source_validation_accuracy_then_min_loss_within_1e-6
+  target_evaluation: target_once_after_best_reload
+# Paper margin=0.001, explicitly selected by the user over script's 1e-10.
+model_params: {feature_dim: 32, sigma: 2.0, gce_q: 0.7, triplet_margin: 0.001, factor_weight: 1.0, triplet_weight: 1.0, mask_ratio: 0.2}

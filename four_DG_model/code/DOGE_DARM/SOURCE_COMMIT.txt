@@ -1,0 +1,7 @@
+Repository: https://github.com/mozhenling/doge-darm
+Branch: master
+Audited commit: 8cc91743734e465c479e8c88026c94b5956aacea
+Source files: algorithms/classes/DARM.py, algorithms/trainer.py, algorithms/optimization.py, networks/diag_nets.py
+
+Checked on: 2026-10-08 (Asia/Shanghai)
+Pinned sources: ../_verify/author_sources/DOGE_DARM

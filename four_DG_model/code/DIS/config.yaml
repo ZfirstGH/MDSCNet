@@ -1,0 +1,21 @@
+model: DIS
+data:
+  input_length: 1024
+  stride: 1124
+  source_domains: 2
+  target_domains: 2
+  cwru: {samples_per_class_domain: 100, source_train_fraction: 0.6}
+  hust: {samples_per_class_domain: 150, source_train_fraction: 0.7}
+training:
+  batch_size_per_source: 32
+  teacher_epochs: 100
+  student_epochs: 100
+  validation_frequency_epochs: 1
+  optimizer: Nesterov-SGD
+  learning_rate: 0.01
+  momentum: 0.9
+  weight_decay: 0.0005
+  manual_lr_decay_after_epochs: [0.7, 0.9]
+  checkpoint_selection: max_source_validation_accuracy_then_min_loss_within_1e-6
+  evaluation: source_validation_every_epoch_then_target_once_after_best_reload
+model_params: {alpha: 1.0, beta: 1.0, lambda_d_adv: 0.1, lambda_cls_adv: 0.1, lambda_cosine: 0.01, grl_weight: 1.0}
